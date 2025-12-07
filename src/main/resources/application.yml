@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: power-plant-simulator
+  jpa:
+    open-in-view: false
+
+power-output-calculation:
+  age-variable-name: age
+  formula: 20 * (1 - (age / 365.0 * 0.005))
+  plant-setup-days: 60
+  years-life-span: 25
+  yearly-sun-hours: 1000

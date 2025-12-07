@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    username: postgres
+    password: postgres
+    url: jdbc:postgresql://database:5432/solar
+  flyway:
+    enabled: true

@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Power plant 1",
+    "age": "string"
+  },
+  {
+    "name": "Power plant 2",
+    "age": 473
+  }
+]
